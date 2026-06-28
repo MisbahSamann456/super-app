@@ -1,16 +1,56 @@
-# React + Vite
+# ⚡ Super App
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A multi-feature React dashboard combining weather, news, notes, timer, and movie discovery.
 
-Currently, two official plugins are available:
+## 🔗 Live Demo
+[Click here to view the app](https://gleaming-sprinkles-39ba18.netlify.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🛠 Tech Stack
+- React.js (Vite)
+- React Router DOM v6
+- Zustand (State Management)
+- Tailwind CSS
+- OpenWeatherMap API
+- NewsAPI
+- OMDB API
 
-## React Compiler
+## ✨ Features
+- 🔐 User Registration & Login with validation
+- 🎯 Category selection (min 3 required)
+- 🌤 Live weather updates by city
+- 📰 Auto-rotating news headlines (every 2 seconds)
+- ⏱ Countdown timer with pause/resume/reset
+- 📝 Notes with localStorage persistence
+- 🎬 Movie discovery by category
+- 🎥 Movie detail modal with full info
+- 🚪 Logout functionality
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📁 Project Structure
+\`\`\`
+super-app/
+├── src/
+│   ├── components/    # Atomic UI blocks (WeatherWidget, NewsWidget, TimerWidget, NotesWidget, MovieCard, MovieModal, CategoryCard, RegistrationForm)
+│   ├── pages/         # View coordinators (Register, Categories, Dashboard, Movies)
+│   ├── services/      # API abstractions (weatherApi, newsApi, movieApi)
+│   ├── store/         # Zustand global store (useStore)
+│   └── routes/        # Protected routing (AppRoutes)
+\`\`\`
 
-## Expanding the Oxlint configuration
+## 🚀 Setup Instructions
+\`\`\`bash
+git clone https://github.com/YOUR_USERNAME/super-app.git
+cd super-app
+npm install
+npm run dev
+\`\`\`
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## 🔑 APIs Used
+- **OpenWeatherMap API** — Live weather data (temperature, humidity, pressure, wind)
+- **NewsAPI** — Real-time headlines with auto-rotation
+- **OMDB API** — Movie discovery & detailed info modal
+
+## 📱 Screens
+1. **Registration Screen** — Split-pane layout with validation
+2. **Category Selection** — Interactive grid with min 3 selection
+3. **Dashboard** — 5 modular widgets in responsive grid
+4. **Movies** — Horizontal scroll by category with detail modal
